@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <title>Sorteio</title>
+</head>
+
+<body>
+
+
+
+    <div>
+        <img class="imagem" src="./img/fundo1.png" alt="simbolo">
+    </div>
+
+
+    <div class="titulo">
+        <h2>Digite Seu Número !</h2>
+    </div>
+
+
+    <div class="inputs">
+        <input placeholder="entre" class="input-min" type="number">
+        <input placeholder="e" class="input-max" type="number">
+    </div>
+
+    <button onclick="gerarNumero()">Sortear</button>
+
+</body>
+
+<div id="resultado-modal" class="modal">
+    <div class="modal-content">
+        <h3>🎉 Resultado do Sorteio</h3>
+        <p id="resultado-texto"></p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+
+<script src="./scripts.js"></script>
+
+</html>
